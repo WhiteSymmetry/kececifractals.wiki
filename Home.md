@@ -33,6 +33,11 @@ Keçeci Circle Fractal: Keçeci-style circle fractal.
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![Linted with Ruff](https://img.shields.io/badge/Linted%20with-Ruff-green?logo=python&logoColor=white)](https://github.com/astral-sh/ruff)
 
+![PyPI Downloads](https://img.shields.io/pypi/dm/kececifractals?logo=pypi&label=PyPi%20downloads)
+[![](https://data.jsdelivr.com/v1/package/gh/WhiteSymmetry/kececifractals/badge)](https://www.jsdelivr.com/package/gh/WhiteSymmetry/kececifractals)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/kececifractals?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/kececifractals)
+[![Socket Badge](https://badge.socket.dev/pypi/package/kececifractals/0.1.5?artifact_id=tar-gz)](https://socket.dev/pypi/package/kececifractals)
+
 ---
 
 <p align="left">
@@ -84,6 +89,7 @@ This module provides two primary functionalities for generating Keçeci Fractals
 2.  visualize_qec_fractal(): Generates fractals customized for modeling the (version >= 0.1.1)
     concept of Quantum Error Correction (QEC) codes.
 3. Stratum Model Visualization (version >= 0.1.2)
+4. 3D Keçeci Fractals (version >= 0.1.6)
 
 Many systems encountered in nature and engineering exhibit complex and hierarchical geometric structures. Fractal geometry provides a powerful tool for understanding and modeling these structures. However, existing deterministic circle packing fractals, such as the Apollonian gasket, often adhere to fixed geometric rules and may fall short in accurately reflecting the diversity of observed structures. Addressing the need for greater flexibility in modeling physical and mathematical systems, this paper introduces the Keçeci Circle Fractal (KCF), a novel deterministic fractal. The KCF is generated through a recursive algorithm where a parent circle contains child circles scaled down by a specific `scale_factor` and whose number (`initial_children`, `recursive_children`) is controllable. These parameters allow for the tuning of the fractal's morphological characteristics (e.g., density, void distribution, boundary complexity) over a wide range. The primary advantage of the KCF lies in its tunable geometry, enabling more realistic modeling of diverse systems with varying structural parameters, such as porous media (for fluid flow simulations), granular material packings, foam structures, or potentially biological aggregations. Furthermore, the controllable structure of the KCF provides an ideal testbed for investigating structure-dependent physical phenomena like wave scattering, heat transfer, or electrical conductivity. Mathematically, it offers opportunities to study variations in fractal dimension and packing efficiency for different parameter values. In conclusion, the Keçeci Circle Fractal emerges as a valuable and versatile tool for generating geometries with controlled complexity and investigating structure-property relationships across multidisciplinary fields.
 
@@ -272,6 +278,7 @@ Keçeci, Mehmet. "Scalable Complexity: Mathematical Analysis and Potential for P
 ```
 
 🧬🦠🧊🧂💧🛢️🌀🔄➗📏🧱⚙️🎛️🌍🧵🔧🛠️🏗️🧪✅🔬🎚️🌐
+
 Analogy: Scalable complexity: Mathematical analysis and potential for physical applications of the Keçeci circle fractal. Mehmet Keçeci
 
 The Keçeci Circle Fractal is like an architectural system where the builder doesn’t just lay bricks—but can dynamically adjust each brick’s size, count, and spacing on demand.
@@ -291,6 +298,8 @@ Bu analojiler, KÇF’nin öne çıkan yeniliği olan kontrollü, ölçeklenebil
 ![Keçeci Fractals Example](https://github.com/WhiteSymmetry/kececifractals/blob/main/examples/KCF-1.jpg?raw=true)
 
 ---
+
+🌊🔌🌡️
 
 Physics Analogy: Scalable complexity: Mathematical analysis and potential for physical applications of the Keçeci circle fractal. Mehmet Keçeci
 
